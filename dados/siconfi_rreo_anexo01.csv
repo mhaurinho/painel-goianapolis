@@ -11891,3 +11891,307 @@ exercicio,demonstrativo,periodo,periodicidade,instituicao,cod_ibge,uf,populacao,
 2026,RREO,4,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),PessoalEEncargosSociaisIntra,PESSOAL E ENCARGOS SOCIAIS,11000.0
 2026,RREO,4,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),PessoalEEncargosSociaisIntra,PESSOAL E ENCARGOS SOCIAIS,11000.0
 2026,RREO,4,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),PessoalEEncargosSociaisIntra,PESSOAL E ENCARGOS SOCIAIS,11000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitasExcetoIntraOrcamentarias,RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I),121543480.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitasExcetoIntraOrcamentarias,RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I),121543480.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitasExcetoIntraOrcamentarias,RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I),16131425.65
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),ReceitasExcetoIntraOrcamentarias,RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I),13.27
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitasExcetoIntraOrcamentarias,RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I),83232805.3
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),ReceitasExcetoIntraOrcamentarias,RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I),68.48
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitasExcetoIntraOrcamentarias,RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I),38310674.7
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitasCorrentes,RECEITAS CORRENTES,109685565.67
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitasCorrentes,RECEITAS CORRENTES,109685565.67
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitasCorrentes,RECEITAS CORRENTES,15700026.72
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),ReceitasCorrentes,RECEITAS CORRENTES,14.31
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitasCorrentes,RECEITAS CORRENTES,77755225.95
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),ReceitasCorrentes,RECEITAS CORRENTES,70.89
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitasCorrentes,RECEITAS CORRENTES,31930339.72
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitaTributaria,"IMPOSTOS, TAXAS E CONTRIBUIÇÕES DE MELHORIA",13997597.87
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitaTributaria,"IMPOSTOS, TAXAS E CONTRIBUIÇÕES DE MELHORIA",13997597.87
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitaTributaria,"IMPOSTOS, TAXAS E CONTRIBUIÇÕES DE MELHORIA",2169907.17
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),ReceitaTributaria,"IMPOSTOS, TAXAS E CONTRIBUIÇÕES DE MELHORIA",15.5
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitaTributaria,"IMPOSTOS, TAXAS E CONTRIBUIÇÕES DE MELHORIA",12941792.86
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),ReceitaTributaria,"IMPOSTOS, TAXAS E CONTRIBUIÇÕES DE MELHORIA",92.46
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitaTributaria,"IMPOSTOS, TAXAS E CONTRIBUIÇÕES DE MELHORIA",1055805.01
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,Impostos,Impostos,13347871.32
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),Impostos,Impostos,13347871.32
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),Impostos,Impostos,1896552.13
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),Impostos,Impostos,14.21
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),Impostos,Impostos,11176416.94
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),Impostos,Impostos,83.73
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),Impostos,Impostos,2171454.38
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,Taxas,Taxas,626889.32
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),Taxas,Taxas,626889.32
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),Taxas,Taxas,1085901.44
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),Taxas,Taxas,173.22
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),Taxas,Taxas,1765375.92
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),Taxas,Taxas,281.61
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),Taxas,Taxas,-1138486.6
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ContribuicaoDeMelhoria,Contribuição de Melhoria,22837.23
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ContribuicaoDeMelhoria,Contribuição de Melhoria,22837.23
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),ContribuicaoDeMelhoria,Contribuição de Melhoria,-812546.4
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),ContribuicaoDeMelhoria,Contribuição de Melhoria,-3557.99
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),ContribuicaoDeMelhoria,Contribuição de Melhoria,22837.23
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitaDeContribuicoes,CONTRIBUIÇÕES,550932.33
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitaDeContribuicoes,CONTRIBUIÇÕES,550932.33
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitaDeContribuicoes,CONTRIBUIÇÕES,50445.72
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),ReceitaDeContribuicoes,CONTRIBUIÇÕES,9.16
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitaDeContribuicoes,CONTRIBUIÇÕES,279305.43
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),ReceitaDeContribuicoes,CONTRIBUIÇÕES,50.7
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitaDeContribuicoes,CONTRIBUIÇÕES,271626.9
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ContribuicaoDeIluminacaoPublica,Contribuição para o Custeio do Serviço de Iluminação Pública,550932.33
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ContribuicaoDeIluminacaoPublica,Contribuição para o Custeio do Serviço de Iluminação Pública,550932.33
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),ContribuicaoDeIluminacaoPublica,Contribuição para o Custeio do Serviço de Iluminação Pública,50445.72
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),ContribuicaoDeIluminacaoPublica,Contribuição para o Custeio do Serviço de Iluminação Pública,9.16
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ContribuicaoDeIluminacaoPublica,Contribuição para o Custeio do Serviço de Iluminação Pública,279305.43
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),ContribuicaoDeIluminacaoPublica,Contribuição para o Custeio do Serviço de Iluminação Pública,50.7
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),ContribuicaoDeIluminacaoPublica,Contribuição para o Custeio do Serviço de Iluminação Pública,271626.9
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitaPatrimonial,RECEITA PATRIMONIAL,892683.51
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitaPatrimonial,RECEITA PATRIMONIAL,892683.51
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitaPatrimonial,RECEITA PATRIMONIAL,324100.98
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),ReceitaPatrimonial,RECEITA PATRIMONIAL,36.31
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitaPatrimonial,RECEITA PATRIMONIAL,1498070.96
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),ReceitaPatrimonial,RECEITA PATRIMONIAL,167.82
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitaPatrimonial,RECEITA PATRIMONIAL,-605387.45
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitasImobiliarias,Exploração do Patrimônio Imobiliário do Estado,9991.29
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitasImobiliarias,Exploração do Patrimônio Imobiliário do Estado,9991.29
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitasImobiliarias,Exploração do Patrimônio Imobiliário do Estado,9991.29
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitasDeValoresMobiliarios,Valores Mobiliários,879837.56
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitasDeValoresMobiliarios,Valores Mobiliários,879837.56
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitasDeValoresMobiliarios,Valores Mobiliários,324100.98
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),ReceitasDeValoresMobiliarios,Valores Mobiliários,36.84
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitasDeValoresMobiliarios,Valores Mobiliários,1498070.96
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),ReceitasDeValoresMobiliarios,Valores Mobiliários,170.27
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitasDeValoresMobiliarios,Valores Mobiliários,-618233.4
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,OutrasReceitasPatrimoniais,Demais Receitas Patrimoniais,2854.66
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),OutrasReceitasPatrimoniais,Demais Receitas Patrimoniais,2854.66
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),OutrasReceitasPatrimoniais,Demais Receitas Patrimoniais,2854.66
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitaAgropecuaria,RECEITA AGROPECUÁRIA,2854.66
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitaAgropecuaria,RECEITA AGROPECUÁRIA,2854.66
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitaAgropecuaria,RECEITA AGROPECUÁRIA,2854.66
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitaIndustrial,RECEITA INDUSTRIAL,2854.66
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitaIndustrial,RECEITA INDUSTRIAL,2854.66
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitaIndustrial,RECEITA INDUSTRIAL,2854.66
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitaDeServicos,RECEITA DE SERVIÇOS,52854.66
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitaDeServicos,RECEITA DE SERVIÇOS,52854.66
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitaDeServicos,RECEITA DE SERVIÇOS,-1112.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),ReceitaDeServicos,RECEITA DE SERVIÇOS,-2.1
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitaDeServicos,RECEITA DE SERVIÇOS,84745.95
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),ReceitaDeServicos,RECEITA DE SERVIÇOS,160.34
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitaDeServicos,RECEITA DE SERVIÇOS,-31891.29
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,OutrosServicos,Outros Serviços,52854.66
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),OutrosServicos,Outros Serviços,52854.66
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),OutrosServicos,Outros Serviços,-1112.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),OutrosServicos,Outros Serviços,-2.1
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),OutrosServicos,Outros Serviços,84745.95
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),OutrosServicos,Outros Serviços,160.34
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),OutrosServicos,Outros Serviços,-31891.29
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,TransferenciasCorrentes,TRANSFERÊNCIAS CORRENTES,93603003.01
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),TransferenciasCorrentes,TRANSFERÊNCIAS CORRENTES,93603003.01
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),TransferenciasCorrentes,TRANSFERÊNCIAS CORRENTES,13156684.85
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),TransferenciasCorrentes,TRANSFERÊNCIAS CORRENTES,14.06
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),TransferenciasCorrentes,TRANSFERÊNCIAS CORRENTES,62931507.74
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),TransferenciasCorrentes,TRANSFERÊNCIAS CORRENTES,67.23
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),TransferenciasCorrentes,TRANSFERÊNCIAS CORRENTES,30671495.27
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,TransferenciasCorrentesDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,55010693.89
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),TransferenciasCorrentesDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,55010693.89
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),TransferenciasCorrentesDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,6582516.08
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),TransferenciasCorrentesDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,11.97
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),TransferenciasCorrentesDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,33073376.25
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),TransferenciasCorrentesDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,60.12
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),TransferenciasCorrentesDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,21937317.64
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,TransferenciasCorrentesDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,23223745.15
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),TransferenciasCorrentesDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,23223745.15
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),TransferenciasCorrentesDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,4710384.26
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),TransferenciasCorrentesDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,20.28
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),TransferenciasCorrentesDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,19560823.36
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),TransferenciasCorrentesDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,84.23
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),TransferenciasCorrentesDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,3662921.79
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,TransferenciasCorrentesDosMunicipiosEDeSuasEntidades,Transferências dos Municípios e de suas Entidades,8563.97
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),TransferenciasCorrentesDosMunicipiosEDeSuasEntidades,Transferências dos Municípios e de suas Entidades,8563.97
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),TransferenciasCorrentesDosMunicipiosEDeSuasEntidades,Transferências dos Municípios e de suas Entidades,8563.97
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,TransferenciasCorrentesDeOutrasInstituicoesPublicas,Transferências de Outras Instituições Públicas,15360000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),TransferenciasCorrentesDeOutrasInstituicoesPublicas,Transferências de Outras Instituições Públicas,15360000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),TransferenciasCorrentesDeOutrasInstituicoesPublicas,Transferências de Outras Instituições Públicas,1863784.51
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),TransferenciasCorrentesDeOutrasInstituicoesPublicas,Transferências de Outras Instituições Públicas,12.13
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),TransferenciasCorrentesDeOutrasInstituicoesPublicas,Transferências de Outras Instituições Públicas,10297308.13
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),TransferenciasCorrentesDeOutrasInstituicoesPublicas,Transferências de Outras Instituições Públicas,67.04
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),TransferenciasCorrentesDeOutrasInstituicoesPublicas,Transferências de Outras Instituições Públicas,5062691.87
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,OutrasReceitasCorrentes,OUTRAS RECEITAS CORRENTES,582784.97
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),OutrasReceitasCorrentes,OUTRAS RECEITAS CORRENTES,582784.97
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),OutrasReceitasCorrentes,OUTRAS RECEITAS CORRENTES,19803.01
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),OutrasReceitasCorrentes,OUTRAS RECEITAS CORRENTES,3.4
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),OutrasReceitasCorrentes,OUTRAS RECEITAS CORRENTES,562981.96
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,IndenizacoesERestituicoes,"Indenizações, Restituições e Ressarcimentos",500000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),IndenizacoesERestituicoes,"Indenizações, Restituições e Ressarcimentos",500000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),IndenizacoesERestituicoes,"Indenizações, Restituições e Ressarcimentos",8844.1
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),IndenizacoesERestituicoes,"Indenizações, Restituições e Ressarcimentos",1.77
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),IndenizacoesERestituicoes,"Indenizações, Restituições e Ressarcimentos",491155.9
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitasCorrentesDiversas,Demais Receitas Correntes,82784.97
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitasCorrentesDiversas,Demais Receitas Correntes,82784.97
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitasCorrentesDiversas,Demais Receitas Correntes,10958.91
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),ReceitasCorrentesDiversas,Demais Receitas Correntes,13.24
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitasCorrentesDiversas,Demais Receitas Correntes,71826.06
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitasDeCapital,RECEITAS DE CAPITAL,11857914.33
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitasDeCapital,RECEITAS DE CAPITAL,11857914.33
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitasDeCapital,RECEITAS DE CAPITAL,431398.93
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),ReceitasDeCapital,RECEITAS DE CAPITAL,3.64
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitasDeCapital,RECEITAS DE CAPITAL,5477579.35
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),ReceitasDeCapital,RECEITAS DE CAPITAL,46.19
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitasDeCapital,RECEITAS DE CAPITAL,6380334.98
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitasDeOperacoesDeCredito,OPERAÇÕES DE CRÉDITO,4000000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitasDeOperacoesDeCredito,OPERAÇÕES DE CRÉDITO,4000000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitasDeOperacoesDeCredito,OPERAÇÕES DE CRÉDITO,4000000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,OperacoesDeCreditoInternas,Operações de Crédito - Mercado Interno,4000000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),OperacoesDeCreditoInternas,Operações de Crédito - Mercado Interno,4000000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),OperacoesDeCreditoInternas,Operações de Crédito - Mercado Interno,4000000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,TransferenciasDeCapital,TRANSFERÊNCIAS DE CAPITAL,7857914.33
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),TransferenciasDeCapital,TRANSFERÊNCIAS DE CAPITAL,7857914.33
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),TransferenciasDeCapital,TRANSFERÊNCIAS DE CAPITAL,431398.93
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),TransferenciasDeCapital,TRANSFERÊNCIAS DE CAPITAL,5.49
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),TransferenciasDeCapital,TRANSFERÊNCIAS DE CAPITAL,5477579.35
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),TransferenciasDeCapital,TRANSFERÊNCIAS DE CAPITAL,69.71
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),TransferenciasDeCapital,TRANSFERÊNCIAS DE CAPITAL,2380334.98
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,TransferenciasDeCapitalDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,6822914.33
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),TransferenciasDeCapitalDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,6822914.33
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),TransferenciasDeCapitalDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,431398.93
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),TransferenciasDeCapitalDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,6.32
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),TransferenciasDeCapitalDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,5477579.35
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),TransferenciasDeCapitalDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,80.28
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),TransferenciasDeCapitalDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,1345334.98
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,TransferenciasDeCapitalDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,1035000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),TransferenciasDeCapitalDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,1035000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),TransferenciasDeCapitalDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,1035000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,SubtotalDasReceitas,SUBTOTAL DAS RECEITAS (III) = (I + II),121543480.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),SubtotalDasReceitas,SUBTOTAL DAS RECEITAS (III) = (I + II),121543480.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),SubtotalDasReceitas,SUBTOTAL DAS RECEITAS (III) = (I + II),16131425.65
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),SubtotalDasReceitas,SUBTOTAL DAS RECEITAS (III) = (I + II),13.27
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),SubtotalDasReceitas,SUBTOTAL DAS RECEITAS (III) = (I + II),83232805.3
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),SubtotalDasReceitas,SUBTOTAL DAS RECEITAS (III) = (I + II),68.48
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),SubtotalDasReceitas,SUBTOTAL DAS RECEITAS (III) = (I + II),38310674.7
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,TotalReceitas,TOTAL DAS RECEITAS (V) = (III + IV),121543480.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),TotalReceitas,TOTAL DAS RECEITAS (V) = (III + IV),121543480.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),TotalReceitas,TOTAL DAS RECEITAS (V) = (III + IV),16131425.65
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),TotalReceitas,TOTAL DAS RECEITAS (V) = (III + IV),13.27
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),TotalReceitas,TOTAL DAS RECEITAS (V) = (III + IV),83232805.3
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),TotalReceitas,TOTAL DAS RECEITAS (V) = (III + IV),68.48
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (a-c),TotalReceitas,TOTAL DAS RECEITAS (V) = (III + IV),38310674.7
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,TotalReceitasComDeficit,TOTAL COM DÉFICIT (VII) = (V + VI),121543480.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),TotalReceitasComDeficit,TOTAL COM DÉFICIT (VII) = (V + VI),121543480.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,No Bimestre (b),TotalReceitasComDeficit,TOTAL COM DÉFICIT (VII) = (V + VI),16131425.65
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (b/a),TotalReceitasComDeficit,TOTAL COM DÉFICIT (VII) = (V + VI),13.27
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),TotalReceitasComDeficit,TOTAL COM DÉFICIT (VII) = (V + VI),83232805.3
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,% (c/a),TotalReceitasComDeficit,TOTAL COM DÉFICIT (VII) = (V + VI),68.48
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),SaldoDeExerciciosAnterioresUtilizadosParaCreditosAdicionais,SALDOS DE EXERCÍCIOS ANTERIORES,2693021.11
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),SaldoDeExerciciosAnterioresUtilizadosParaCreditosAdicionais,SALDOS DE EXERCÍCIOS ANTERIORES,2693021.11
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),SuperavitFinanceiro,Superávit Financeiro Utilizado para Créditos Adicionais,2693021.11
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),SuperavitFinanceiro,Superávit Financeiro Utilizado para Créditos Adicionais,2693021.11
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),DespesasExcetoIntraOrcamentarias,DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII),121532480.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),DespesasExcetoIntraOrcamentarias,DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII),124225501.11
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,DespesasExcetoIntraOrcamentarias,DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII),14483688.94
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),DespesasExcetoIntraOrcamentarias,DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII),88538274.67
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),DespesasExcetoIntraOrcamentarias,DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII),35687226.44
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,DespesasExcetoIntraOrcamentarias,DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII),16862674.64
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),DespesasExcetoIntraOrcamentarias,DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII),80627051.72
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),DespesasExcetoIntraOrcamentarias,DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII),43598449.39
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),DespesasExcetoIntraOrcamentarias,DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII),75158569.43
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),DespesasCorrentes,DESPESAS CORRENTES,95906980.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),DespesasCorrentes,DESPESAS CORRENTES,103903932.8
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,DespesasCorrentes,DESPESAS CORRENTES,12540500.64
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),DespesasCorrentes,DESPESAS CORRENTES,80773117.9
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),DespesasCorrentes,DESPESAS CORRENTES,23130814.9
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,DespesasCorrentes,DESPESAS CORRENTES,15212645.34
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),DespesasCorrentes,DESPESAS CORRENTES,73212799.95
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),DespesasCorrentes,DESPESAS CORRENTES,30691132.85
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),DespesasCorrentes,DESPESAS CORRENTES,68316208.5
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),PessoalEEncargosSociais,PESSOAL E ENCARGOS SOCIAIS,46033500.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),PessoalEEncargosSociais,PESSOAL E ENCARGOS SOCIAIS,49851647.37
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,PessoalEEncargosSociais,PESSOAL E ENCARGOS SOCIAIS,7731516.91
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),PessoalEEncargosSociais,PESSOAL E ENCARGOS SOCIAIS,38747329.23
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),PessoalEEncargosSociais,PESSOAL E ENCARGOS SOCIAIS,11104318.14
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,PessoalEEncargosSociais,PESSOAL E ENCARGOS SOCIAIS,7731516.91
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),PessoalEEncargosSociais,PESSOAL E ENCARGOS SOCIAIS,38747329.13
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),PessoalEEncargosSociais,PESSOAL E ENCARGOS SOCIAIS,11104318.24
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),PessoalEEncargosSociais,PESSOAL E ENCARGOS SOCIAIS,38694317.25
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),OutrasDespesasCorrentes,OUTRAS DESPESAS CORRENTES,49873480.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),OutrasDespesasCorrentes,OUTRAS DESPESAS CORRENTES,54052285.43
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,OutrasDespesasCorrentes,OUTRAS DESPESAS CORRENTES,4808983.73
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),OutrasDespesasCorrentes,OUTRAS DESPESAS CORRENTES,42025788.67
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),OutrasDespesasCorrentes,OUTRAS DESPESAS CORRENTES,12026496.76
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,OutrasDespesasCorrentes,OUTRAS DESPESAS CORRENTES,7481128.43
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),OutrasDespesasCorrentes,OUTRAS DESPESAS CORRENTES,34465470.82
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),OutrasDespesasCorrentes,OUTRAS DESPESAS CORRENTES,19586814.61
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),OutrasDespesasCorrentes,OUTRAS DESPESAS CORRENTES,29621891.25
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),DespesasDeCapital,DESPESAS DE CAPITAL,25125500.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),DespesasDeCapital,DESPESAS DE CAPITAL,20150367.54
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,DespesasDeCapital,DESPESAS DE CAPITAL,1943188.3
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),DespesasDeCapital,DESPESAS DE CAPITAL,7765156.77
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),DespesasDeCapital,DESPESAS DE CAPITAL,12385210.77
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,DespesasDeCapital,DESPESAS DE CAPITAL,1650029.3
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),DespesasDeCapital,DESPESAS DE CAPITAL,7414251.77
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),DespesasDeCapital,DESPESAS DE CAPITAL,12736115.77
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),DespesasDeCapital,DESPESAS DE CAPITAL,6842360.93
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),Investimentos,INVESTIMENTOS,23605500.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),Investimentos,INVESTIMENTOS,18744611.02
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,Investimentos,INVESTIMENTOS,1797232.42
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),Investimentos,INVESTIMENTOS,7018428.99
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),Investimentos,INVESTIMENTOS,11726182.03
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,Investimentos,INVESTIMENTOS,1504073.42
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),Investimentos,INVESTIMENTOS,6667523.99
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),Investimentos,INVESTIMENTOS,12077087.03
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),Investimentos,INVESTIMENTOS,6095633.15
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),AmortizacaoDaDivida,AMORTIZAÇÃO DA DÍVIDA,1520000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),AmortizacaoDaDivida,AMORTIZAÇÃO DA DÍVIDA,1405756.52
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,AmortizacaoDaDivida,AMORTIZAÇÃO DA DÍVIDA,145955.88
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),AmortizacaoDaDivida,AMORTIZAÇÃO DA DÍVIDA,746727.78
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),AmortizacaoDaDivida,AMORTIZAÇÃO DA DÍVIDA,659028.74
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,AmortizacaoDaDivida,AMORTIZAÇÃO DA DÍVIDA,145955.88
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),AmortizacaoDaDivida,AMORTIZAÇÃO DA DÍVIDA,746727.78
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),AmortizacaoDaDivida,AMORTIZAÇÃO DA DÍVIDA,659028.74
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),AmortizacaoDaDivida,AMORTIZAÇÃO DA DÍVIDA,746727.78
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),ReservaDeContingencia,RESERVA DE CONTINGÊNCIA,500000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),ReservaDeContingencia,RESERVA DE CONTINGÊNCIA,171200.77
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),ReservaDeContingencia,RESERVA DE CONTINGÊNCIA,171200.77
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),ReservaDeContingencia,RESERVA DE CONTINGÊNCIA,171200.77
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),DespesasIntraOrcamentariasTotal,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),11000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),DespesasIntraOrcamentariasTotal,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),11000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),DespesasIntraOrcamentariasTotal,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),11000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),DespesasIntraOrcamentariasTotal,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),11000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),SubtotalDasDespesas,SUBTOTAL DAS DESPESAS (X) = (VIII + IX),121543480.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),SubtotalDasDespesas,SUBTOTAL DAS DESPESAS (X) = (VIII + IX),124236501.11
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,SubtotalDasDespesas,SUBTOTAL DAS DESPESAS (X) = (VIII + IX),14483688.94
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),SubtotalDasDespesas,SUBTOTAL DAS DESPESAS (X) = (VIII + IX),88538274.67
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),SubtotalDasDespesas,SUBTOTAL DAS DESPESAS (X) = (VIII + IX),35698226.44
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,SubtotalDasDespesas,SUBTOTAL DAS DESPESAS (X) = (VIII + IX),16862674.64
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),SubtotalDasDespesas,SUBTOTAL DAS DESPESAS (X) = (VIII + IX),80627051.72
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),SubtotalDasDespesas,SUBTOTAL DAS DESPESAS (X) = (VIII + IX),43609449.39
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),SubtotalDasDespesas,SUBTOTAL DAS DESPESAS (X) = (VIII + IX),75158569.43
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),TotalDespesas,TOTAL DAS DESPESAS (XII) = (X + XI),121543480.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),TotalDespesas,TOTAL DAS DESPESAS (XII) = (X + XI),124236501.11
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,TotalDespesas,TOTAL DAS DESPESAS (XII) = (X + XI),14483688.94
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),TotalDespesas,TOTAL DAS DESPESAS (XII) = (X + XI),88538274.67
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),TotalDespesas,TOTAL DAS DESPESAS (XII) = (X + XI),35698226.44
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,TotalDespesas,TOTAL DAS DESPESAS (XII) = (X + XI),16862674.64
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),TotalDespesas,TOTAL DAS DESPESAS (XII) = (X + XI),80627051.72
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),TotalDespesas,TOTAL DAS DESPESAS (XII) = (X + XI),43609449.39
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),TotalDespesas,TOTAL DAS DESPESAS (XII) = (X + XI),75158569.43
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),Superavit,SUPERÁVIT (XIII),2605753.58
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),Superavit,SUPERÁVIT (XIII),8074235.87
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),TotalDespesasComSuperavit,TOTAL COM SUPERÁVIT (XIV) = (XII + XIII),121543480.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),TotalDespesasComSuperavit,TOTAL COM SUPERÁVIT (XIV) = (XII + XIII),124236501.11
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,TotalDespesasComSuperavit,TOTAL COM SUPERÁVIT (XIV) = (XII + XIII),14483688.94
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),TotalDespesasComSuperavit,TOTAL COM SUPERÁVIT (XIV) = (XII + XIII),88538274.67
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,TotalDespesasComSuperavit,TOTAL COM SUPERÁVIT (XIV) = (XII + XIII),16862674.64
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),TotalDespesasComSuperavit,TOTAL COM SUPERÁVIT (XIV) = (XII + XIII),83232805.3
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),TotalDespesasComSuperavit,TOTAL COM SUPERÁVIT (XIV) = (XII + XIII),83232805.3
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),DespesasIntraOrcamentarias,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),11000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),DespesasIntraOrcamentarias,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),11000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),DespesasIntraOrcamentarias,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),11000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),DespesasIntraOrcamentarias,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),11000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),DespesasCorrentesIntra,DESPESAS CORRENTES,11000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),DespesasCorrentesIntra,DESPESAS CORRENTES,11000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),DespesasCorrentesIntra,DESPESAS CORRENTES,11000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),DespesasCorrentesIntra,DESPESAS CORRENTES,11000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),PessoalEEncargosSociaisIntra,PESSOAL E ENCARGOS SOCIAIS,11000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),PessoalEEncargosSociaisIntra,PESSOAL E ENCARGOS SOCIAIS,11000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),PessoalEEncargosSociaisIntra,PESSOAL E ENCARGOS SOCIAIS,11000.0
+2026,RREO,5,B,Prefeitura Municipal de Goianápolis - GO,5208400,GO,14758,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),PessoalEEncargosSociaisIntra,PESSOAL E ENCARGOS SOCIAIS,11000.0
